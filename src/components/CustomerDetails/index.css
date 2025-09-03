@@ -1,0 +1,130 @@
+.customer-details-main-container{
+min-height: 100vh;
+display:flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.details-container {
+  width: 50%;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1976d2;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Customer Info Card */
+.customer-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.customer-card h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.customer-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.edit-btn {
+    width: fit-content;
+  margin-top: 10px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #1565c0;
+}
+
+/* Address Section */
+.address-section {
+  margin-top: 20px;
+}
+
+.address-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.address-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.address-card p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.onlyone-btn {
+  margin-top: 20px;
+  padding: 10px 16px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.onlyone-btn:hover {
+  background: #388e3c;
+}
+
+
+.add-btn {
+  background: #4caf50;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.add-btn:hover {
+  background: #388e3c;
+}
+
+
+.address-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.address-header h3 {
+  margin: 0;
+  align-self: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .address-card {
+    flex: 1 1 100%;
+  }
+}

@@ -1,0 +1,167 @@
+.list-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Controls (Search, Sort, Clear) */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.controls input,
+.controls select,
+.controls button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 150px;
+  margin-right: 10px;
+}
+
+.controls input {
+  align-self: stretch;
+  flex: 2;
+}
+
+
+.clear-btn {
+  width:150px;
+  background: #ff9800;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  align-self: flex-start;
+}
+
+.search-btn{
+  width: 150px;
+}
+
+.clear-btn:hover {
+  background: #f57c00;
+}
+
+/* Table Styles */
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.customer-table th,
+.customer-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.customer-table th {
+  background: #1976d2;
+  color: white;
+}
+
+.customer-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Action buttons */
+.edit-btn-list {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.delete-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.edit-btn:hover { background: #388e3c; }
+.delete-btn:hover { background: #c62828; }
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination button {
+  width: 90px;
+  padding: 6px 12px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.pagination button:disabled {
+  background: #827f7f;
+  cursor: not-allowed;
+}
+
+.pagenation-text{
+  margin-right: 10px;
+}
+
+.pagination select {
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #383535;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .customer-table th, .customer-table td {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .pagination {
+    flex-direction: column;
+  }
+}
+
+
+
+.link-cell {
+  color: #0c0f11;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.link-cell:hover {
+  color: #0d47a1;
+}
